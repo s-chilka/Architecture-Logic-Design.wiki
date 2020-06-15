@@ -1,5 +1,8 @@
 All reference material listed here:
 
+### GitHub RTL Design Example:
+https://github.com/westerndigitalcorporation/swerv_eh1
+
 ### Compute:
 * CPU Architecture Comparisons: https://www.realworldtech.com/nehalem/
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf

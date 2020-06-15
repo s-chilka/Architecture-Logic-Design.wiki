@@ -1,7 +1,9 @@
 All reference material listed here:
 
-### GitHub RTL Design Example:
-https://github.com/westerndigitalcorporation/swerv_eh1
+### Online Publishing:
+* GitHub RTL Design Example: https://github.com/westerndigitalcorporation/swerv_eh1
+* Languages of HW (Medium): https://medium.com/software-makes-hardware/the-languages-of-hardware-2954e2138718
+* Just for Fun: 3Blue1Brown: https://www.3blue1brown.com/
 
 ### Compute:
 * CPU Architecture Comparisons: https://www.realworldtech.com/nehalem/
@@ -16,4 +18,3 @@ https://github.com/westerndigitalcorporation/swerv_eh1
 
 ### Platforms:
 * Microsoft Open Compute Servers: https://azure.microsoft.com/en-us/global-infrastructure/hardware-innovation/
-

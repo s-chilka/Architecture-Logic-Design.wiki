@@ -6,6 +6,7 @@ All reference material listed here:
 * Just for Fun: 3Blue1Brown: https://www.3blue1brown.com/
 
 ### Compute:
+* Nehalem Architecture: https://www.researchgate.net/publication/235960679_The_Architecture_of_the_Nehalem_Processor_and_Nehalem-EP_SMP_Platforms
 * Hyperscale dual Core Architecture: https://www.sciencedirect.com/science/article/pii/S0141933112001068
 * CPU Architecture Comparisons: https://www.realworldtech.com/nehalem/
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf

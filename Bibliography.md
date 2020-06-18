@@ -11,6 +11,7 @@ All reference material listed here:
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf
 
 ### Memory:
+* Memory Deepdive: https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/
 * Persistent Memory: https://www.nextplatform.com/2016/04/25/first-steps-program-model-persistent-memory/
 
 ### Power n Performance:

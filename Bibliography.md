@@ -45,6 +45,8 @@ All reference material listed here:
 ### Analog
 * [Digital Loop Theory [TI][PDF]](https://www.ti.com/lit/an/slua622/slua622.pdf?ts=1592955872356&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
+### Logic Design
+* [FIFO Design [TI] [PDF]](https://www.ti.com/lit/an/scaa042a/scaa042a.pdf)
 
 ### Misc Topics:
 * [Hardware Software Partitioning [PDF]](http://courses.ece.ubc.ca/579/hardware_software.pdf)

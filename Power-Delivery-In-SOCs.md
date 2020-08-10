@@ -1,6 +1,6 @@
-*** Fundamentals
+## Fundamentals
 
-**P ~= C * V^2 * a * f
+### P ~= C * V^2 * a * f
 *  P = Dynamic CMOS Power dissipation
 *  C = Capacitance. A function of wire length & transistor Size
 *  V = Supply Voltage. Drops with process technologies

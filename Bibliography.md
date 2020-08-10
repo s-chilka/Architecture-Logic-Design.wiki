@@ -7,8 +7,8 @@ All reference material listed here:
 
 ### CPU:
 * [How CPU Works [Video]](https://www.youtube.com/watch?v=cNN_tTXABUA)
-* Nehalem Architecture: https://www.researchgate.net/publication/235960679_The_Architecture_of_the_Nehalem_Processor_and_Nehalem-EP_SMP_Platforms
-* Sandy Bridge Architecture: https://en.wikichip.org/wiki/intel/microarchitectures/sandy_bridge_(client)
+* [Nehalem Architecture [WEB]](https://www.researchgate.net/publication/235960679_The_Architecture_of_the_Nehalem_Processor_and_Nehalem-EP_SMP_Platforms)
+* [SandyBridge Architecture [WEB]](https://en.wikichip.org/wiki/intel/microarchitectures/sandy_bridge_(client))
 * Hyperscale dual Core Architecture: https://www.sciencedirect.com/science/article/pii/S0141933112001068
 * CPU Architecture Comparisons: https://www.realworldtech.com/nehalem/
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf

@@ -29,6 +29,7 @@ All reference material listed here:
 * Power Modelling and Characterization of Compute devices
 * [SOC Power Delivery [THESIS]](https://pdfs.semanticscholar.org/f4a5/ee1c80cc0b32385bd71e4b52f325241b6162.pdf)
 * [Switched Capacitor VR [THESIS]](https://dash.harvard.edu/handle/1/23845472)
+* [Analyzing CPU Power & Performance [IBM PDF]](http://www.princeton.edu/~mrm/tutorial/hpca2001_tutorial.pdf)
 
 ### Servers:
 * Microsoft Open Compute Servers: https://azure.microsoft.com/en-us/global-infrastructure/hardware-innovation/

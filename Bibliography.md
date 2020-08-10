@@ -36,6 +36,7 @@ All reference material listed here:
 * [Computer Architecture [Northwestern Univ.]](http://users.ece.northwestern.edu/~kcoloma/ece361/lectures/)
 * [Berkeley EECS Tech Papers [WEB]](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-137.html)
 * [Digital Logic [UC Davis] ](http://american.cs.ucdavis.edu/academic/ecs154a.sum14/postscript/)
+* [Computer Architecture [NCTU]](http://twins.ee.nctu.edu.tw/courses/ca_13/lecture/)
 
 ### CPU Trends
 * [Sunny Cove Micro Architecture [WEB]](https://en.wikichip.org/wiki/intel/microarchitectures/sunny_cove)

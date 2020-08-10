@@ -19,8 +19,9 @@ All reference material listed here:
   Provides good description of Execution Unit
 
 ### Memory:
-* Memory Deepdive: https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/
+* [Memory Deep Dive](https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/)
 * Persistent Memory: https://www.nextplatform.com/2016/04/25/first-steps-program-model-persistent-memory/
+* [Memory Hierarchy Design [Slide MK]](https://cs.gmu.edu/~menasce/cs465/slides/CAQA5e_ch2-Complete.pdf)
 
 ### Power n Performance:
 * Connected Standby: https://people.inf.ethz.ch/omutlu/pub/mobile-idle-power-management-intel-skylake_hpca20.pdf

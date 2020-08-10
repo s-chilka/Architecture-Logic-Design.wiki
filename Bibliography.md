@@ -26,5 +26,24 @@ All reference material listed here:
 * Connected Standby: https://people.inf.ethz.ch/omutlu/pub/mobile-idle-power-management-intel-skylake_hpca20.pdf
 * Power Modelling and Characterization of Compute devices
 
-### Platforms:
+### Servers:
 * Microsoft Open Compute Servers: https://azure.microsoft.com/en-us/global-infrastructure/hardware-innovation/
+* [Calculating Server Capacity [WEB]](https://devblogs.microsoft.com/premier-developer/calculating-server-capacity-and-planning-for-future-user-growth/)
+* [Principles Of Cloud Computing [WEB]](https://docs.microsoft.com/en-us/learn/modules/principles-cloud-computing/)
+
+### Lecture Series:
+* [Advanced SOC Design [ETH IP-Zurich]](https://iis-people.ee.ethz.ch/~gmichi/asocd/lecturenotes/)
+* [Computer Architecture [Northwestern Univ.]](http://users.ece.northwestern.edu/~kcoloma/ece361/lectures/)
+* [Berkeley EECS Tech Papers [WEB]](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-137.html)
+* [Digital Logic [UC Davis] ](http://american.cs.ucdavis.edu/academic/ecs154a.sum14/postscript/)
+
+### CPU Trends
+* [Sunny Cove Micro Architecture [WEB]](https://en.wikichip.org/wiki/intel/microarchitectures/sunny_cove)
+
+### Analog
+* [Digital Loop Theory [TI][PDF]](https://www.ti.com/lit/an/slua622/slua622.pdf?ts=1592955872356&ref_url=https%253A%252F%252Fwww.google.com%252F)
+
+
+### Misc Topics:
+* [Hardware Software Partitioning [PDF]](http://courses.ece.ubc.ca/579/hardware_software.pdf)
+* [Automotive Augmented Reality [TI] [WEB]](https://www.ti.com/lit/wp/dlpy009/dlpy009.pdf?ts=1595972187301&ref_url=https%253A%252F%252Fwww.google.com%252F)

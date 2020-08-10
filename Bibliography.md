@@ -14,8 +14,8 @@ All reference material listed here:
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf
 
 ### Graphics:
-[An Intro to GPU Architecture & Programming Models: Video](https://www.youtube.com/watch?v=lGmPy8xpT4E)
-[Intel Graphics Architecture: PDF](https://software.intel.com/sites/default/files/managed/89/92/Intel-Graphics-Architecture-ISA-and-microarchitecture.pdf)
+[An Intro to GPU Architecture & Programming Models](https://www.youtube.com/watch?v=lGmPy8xpT4E)
+[Intel Graphics Architecture](https://software.intel.com/sites/default/files/managed/89/92/Intel-Graphics-Architecture-ISA-and-microarchitecture.pdf)
 
 ### Memory:
 * Memory Deepdive: https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/

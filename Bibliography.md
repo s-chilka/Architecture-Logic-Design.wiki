@@ -24,6 +24,7 @@ All reference material listed here:
 * [Memory Hierarchy Design [Slide MK]](https://cs.gmu.edu/~menasce/cs465/slides/CAQA5e_ch2-Complete.pdf)
 
 ### Power n Performance:
+* [Power Disctribution & Clock Design [UBC][SLIDE]](http://courses.ece.ubc.ca/579/579.PowerGridClock.Lect3.08.pdf)
 * Connected Standby: https://people.inf.ethz.ch/omutlu/pub/mobile-idle-power-management-intel-skylake_hpca20.pdf
 * Power Modelling and Characterization of Compute devices
 * [SOC Power Delivery [THESIS]](https://pdfs.semanticscholar.org/f4a5/ee1c80cc0b32385bd71e4b52f325241b6162.pdf)
@@ -40,6 +41,7 @@ All reference material listed here:
 * [Berkeley EECS Tech Papers [WEB]](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-137.html)
 * [Digital Logic [UC Davis] ](http://american.cs.ucdavis.edu/academic/ecs154a.sum14/postscript/)
 * [Computer Architecture [NCTU]](http://twins.ee.nctu.edu.tw/courses/ca_13/lecture/)
+* [Advanced VLSI Topics [UBC]](http://courses.ece.ubc.ca/579/)
 
 ### CPU Trends
 * [Sunny Cove Micro Architecture [WEB]](https://en.wikichip.org/wiki/intel/microarchitectures/sunny_cove)

@@ -53,3 +53,4 @@ All reference material listed here:
 ### Misc Topics:
 * [Hardware Software Partitioning [PDF]](http://courses.ece.ubc.ca/579/hardware_software.pdf)
 * [Automotive Augmented Reality [TI] [WEB]](https://www.ti.com/lit/wp/dlpy009/dlpy009.pdf?ts=1595972187301&ref_url=https%253A%252F%252Fwww.google.com%252F)
+* [Type II & III Compensator Design [TI]](https://www.ti.com/lit/an/slva662/slva662.pdf?&ts=1590114115437)

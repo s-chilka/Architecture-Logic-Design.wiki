@@ -16,6 +16,7 @@ All reference material listed here:
 ### Graphics:
 * [An Intro to GPU Architecture & Programming Models [VIDEO]](https://www.youtube.com/watch?v=lGmPy8xpT4E)
 * [Intel Graphics Architecture [PDF]](https://software.intel.com/sites/default/files/managed/89/92/Intel-Graphics-Architecture-ISA-and-microarchitecture.pdf)
+  Provides good description of Execution Unit
 
 ### Memory:
 * Memory Deepdive: https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/

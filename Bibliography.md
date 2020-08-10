@@ -6,7 +6,7 @@ All reference material listed here:
 * Just for Fun: 3Blue1Brown: https://www.3blue1brown.com/
 
 ### CPU:
-* [How CPU Works](https://www.youtube.com/watch?v=cNN_tTXABUA): (Video)
+* [How CPU Works [Video]](https://www.youtube.com/watch?v=cNN_tTXABUA): (Video)
 * Nehalem Architecture: https://www.researchgate.net/publication/235960679_The_Architecture_of_the_Nehalem_Processor_and_Nehalem-EP_SMP_Platforms
 * Sandy Bridge Architecture: https://en.wikichip.org/wiki/intel/microarchitectures/sandy_bridge_(client)
 * Hyperscale dual Core Architecture: https://www.sciencedirect.com/science/article/pii/S0141933112001068
@@ -14,6 +14,8 @@ All reference material listed here:
 * DSP: https://users.dimi.uniud.it/~antonio.dangelo/MMS/materials/Guide_to_Digital_Signal_Process.pdf
 
 ### Graphics:
+[An Intro to GPU Architecture & Programming Models [Video]](https://www.youtube.com/watch?v=lGmPy8xpT4E)
+[Intel Graphics Architecture [PDF]](https://software.intel.com/sites/default/files/managed/89/92/Intel-Graphics-Architecture-ISA-and-microarchitecture.pdf)
 
 ### Memory:
 * Memory Deepdive: https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/

@@ -1,7 +1,6 @@
 ## Performance per Watt
 ### Power vs Energy/Bit
-example:
-
+example: <br>
 Write Power = 4 watts
 
 Read Power = 2 watt

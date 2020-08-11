@@ -22,6 +22,7 @@ All reference material listed here:
 * [Memory Deep Dive](https://frankdenneman.nl/2015/02/19/memory-deep-dive-memory-subsystem-bandwidth/)
 * Persistent Memory: https://www.nextplatform.com/2016/04/25/first-steps-program-model-persistent-memory/
 * [Memory Hierarchy Design [Slide MK]](https://cs.gmu.edu/~menasce/cs465/slides/CAQA5e_ch2-Complete.pdf)
+* [Emerging Technologies [BOOK]](http://www.pucrs.br/facin-prov/wp-content/uploads/sites/19/2016/03/tr060.pdf)
 
 ### Power n Performance:
 * [Power Disctribution & Clock Design [UBC][SLIDE]](http://courses.ece.ubc.ca/579/579.PowerGridClock.Lect3.08.pdf)

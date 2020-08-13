@@ -38,6 +38,7 @@ All reference material listed here:
 * [Principles Of Cloud Computing [WEB]](https://docs.microsoft.com/en-us/learn/modules/principles-cloud-computing/)
 
 ### Lecture Series:
+* [Logic Design [STANFORD]](https://web.stanford.edu/class/archive/ee/ee371/ee371.1066/lectures/)
 * [Advanced SOC Design [ETH IP-Zurich]](https://iis-people.ee.ethz.ch/~gmichi/asocd/lecturenotes/)
 * [Computer Architecture [Northwestern Univ.]](http://users.ece.northwestern.edu/~kcoloma/ece361/lectures/)
 * [Berkeley EECS Tech Papers [WEB]](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-137.html)

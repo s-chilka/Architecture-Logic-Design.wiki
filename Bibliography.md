@@ -38,6 +38,7 @@ All reference material listed here:
 * [Principles Of Cloud Computing [WEB]](https://docs.microsoft.com/en-us/learn/modules/principles-cloud-computing/)
 
 ### Lecture Series:
+* [UW Course Material [CS+EE]](https://www.cs.washington.edu/education/courses/)
 * [Advanced VLSI [HOROWITZ]](https://web.stanford.edu/class/archive/ee/ee371/ee371.1066/lectures/)
 * [Advanced SOC Design [ETH IP-Zurich]](https://iis-people.ee.ethz.ch/~gmichi/asocd/lecturenotes/)
 * [Computer Architecture [Northwestern Univ.]](http://users.ece.northwestern.edu/~kcoloma/ece361/lectures/)

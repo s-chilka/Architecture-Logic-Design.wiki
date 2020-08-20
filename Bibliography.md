@@ -6,7 +6,7 @@ All reference material listed here:
 * Just for Fun: 3Blue1Brown: https://www.3blue1brown.com/
 
 ### CPU:
-* [MIPS Overview](http://www.cs.columbia.edu/~martha/courses/3827/sp11/slides/)
+* [MIPS Overview [SLIDES]](http://www.cs.columbia.edu/~martha/courses/3827/sp11/slides/)
 * [How CPU Works [Video]](https://www.youtube.com/watch?v=cNN_tTXABUA)
 * [Nehalem Architecture [WEB]](https://www.researchgate.net/publication/235960679_The_Architecture_of_the_Nehalem_Processor_and_Nehalem-EP_SMP_Platforms)
 * [SandyBridge Architecture [WEB]](https://en.wikichip.org/wiki/intel/microarchitectures/sandy_bridge_(client))

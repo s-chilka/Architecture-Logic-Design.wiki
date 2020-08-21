@@ -28,8 +28,8 @@ CPI : Cycles Per Instruction <br />
    1. **IF: Fetch**: Fetch Instruction from Instruction Memory<br />
    2. **ID: Decode**: Decode Instruction Read from Register File<br />
    3. **EX: Execute**: Execute Opcode in ALU Block<br />
-   4. **MEM: Memory Access**: Read/Write to Memory<br />
-   5. **WB: Write Back**: from Memory to Register File (For Load Operation)<br />
+   4. **MEM: Memory Access**: Read/Write to Memory. Update Program Counter <br />
+   5. **WB: Write Back**: from Memory to Register File (For Load Operation)<br /><br />
  
    * Pipe Hazards<br />
      - **Data Hazard:** Caused due to data dependency in operands. Data WB has not happened before being used by current Instruction in Pipe.<br />

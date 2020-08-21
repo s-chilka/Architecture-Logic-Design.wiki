@@ -32,9 +32,9 @@ CPI : Cycles Per Instruction <br />
    5. **WB: Write Back**: from Memory to Register File (For Load Operation)<br />
  
    * Pipe Hazards<br />
-     - Data Hazard: Caused due to data dependency in operands. Data WB has not happened before being used by current Instruction in Pipe.<br />
-     - Control Hazard: Caused due to Branch Operation where next address has not been computed before current access to that address location.<br />
-     - Solutions: Insert NOP, Data Forwarding.<br /> 
+     - **Data Hazard:** Caused due to data dependency in operands. Data WB has not happened before being used by current Instruction in Pipe.<br />
+     - **Control Hazard:** Caused due to Branch Operation where next address has not been computed before current access to that address location.<br />
+     - **Solutions:** Insert NOP, Data Forwarding.<br /> 
 2. Cache
 
 ### Logic Design

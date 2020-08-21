@@ -1,3 +1,10 @@
+### Power
+
+### **P**_static = **V** * **I** <br />
+### **I**_switch = **C** * **V** * **f** * **a** <br />
+### **P**_switch = **C *** **V^2** * **f** * **a** <br />
+### **P**_total = **P_**switch + **P**_leakage <br />
+
 
 ### Performance
 * [Ratio's & Proportional Reasoning [PDF]](https://www.nctm.org/Handlers/AttachmentHandler.ashx?attachmentID=Pp2mJ8iXqFA%3D#:~:text=The%20two%20methods%20that%20Bonita,other%20is%20invariant%20as%20the)

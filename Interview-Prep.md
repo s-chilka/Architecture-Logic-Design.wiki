@@ -2,8 +2,8 @@
 
 **P**_static = **V** * **I** <br />
 **I**_switch = **C** * **V** * **f** * **a** <br />
-**P**_switch = **C *** **V^2** * **f** * **a** <br />
-**P**_total = **P_**switch + **P**_leakage <br />
+**P**_switch = **C** * **V^2** * **f** * **a** <br />
+**P**_total = **P**_switch + **P**_leakage <br />
 
 
 ### Performance

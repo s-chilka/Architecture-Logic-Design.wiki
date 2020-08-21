@@ -7,9 +7,9 @@ Instruction Execution Time : Time Taken to execute 1 instruction <br />
 CPU Time : Time taken to Execute a Program <br />
 CPI : Cycles Per Instruction
 
-`CPU_TIME = (Instructions/Program) * (Clk Cycles/Instruction) * (Seconds/Clk Cycle)` <br /><br />
-`Relative Performance = (Performance Machine A / Performance Machine B) = (Execution Time B / Execution Time A)` <br /><br />
-`CPI = # Clk Cycles / Instruction ` <br /><br />
+`**CPU_TIME** = (Instructions/Program) * (Clk Cycles/Instruction) * (Seconds/Clk Cycle)` <br /><br />
+`**Relative Performance** = (Performance Machine A / Performance Machine B) = (Execution Time B / Execution Time A)` <br /><br />
+`**CPI** = # Clk Cycles / Instruction ` <br /><br />
 
 ### Logic Design
 #### Parity

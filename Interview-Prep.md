@@ -22,6 +22,11 @@ CPI : Cycles Per Instruction <br />
 **Amadahls Law**: Focus on feature improvement with greater Taffected <br />
 `Timproved (s) = (Taffected (s)/improvement factor) + Tunaffected (s)` <br />
 
+### CPU Architecture
+1. Pipe Lining
+   * Pipe Stages
+2. Cache
+
 ### Logic Design
 #### Parity
 * Even Parity: When the parity Bit is set to 1'b0 when even number of 1's exist in the data and 1'b1 when odd number of 1's exist in data

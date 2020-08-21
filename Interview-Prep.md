@@ -1,6 +1,6 @@
 
 ## Performance
-### [Ratio's & Proportional Reasoning [PDF]](https://www.nctm.org/Handlers/AttachmentHandler.ashx?attachmentID=Pp2mJ8iXqFA%3D#:~:text=The%20two%20methods%20that%20Bonita,other%20is%20invariant%20as%20the)
+* [Ratio's & Proportional Reasoning [PDF]](https://www.nctm.org/Handlers/AttachmentHandler.ashx?attachmentID=Pp2mJ8iXqFA%3D#:~:text=The%20two%20methods%20that%20Bonita,other%20is%20invariant%20as%20the)
 
 
 ## Logic Design

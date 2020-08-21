@@ -3,13 +3,17 @@
 * [Ratio's & Proportional Reasoning [PDF]](https://www.nctm.org/Handlers/AttachmentHandler.ashx?attachmentID=Pp2mJ8iXqFA%3D#:~:text=The%20two%20methods%20that%20Bonita,other%20is%20invariant%20as%20the)
 
 * CPU Performance Equations: <br />
-Instruction Execution Time : Time Taken to execute 1 instruction <br />
-CPU Time : Time taken to Execute a Program <br />
-CPI : Cycles Per Instruction
+Instruction Execution Time : Time Taken to complete 1 instruction <br />
+CPU Execution Time : Time taken to Execute a Program <br />
+CPI : Cycles Per Instruction <br />
 
-`**CPU_TIME** = (Instructions/Program) * (Clk Cycles/Instruction) * (Seconds/Clk Cycle)` <br /><br />
-`**Relative Performance** = (Performance Machine A / Performance Machine B) = (Execution Time B / Execution Time A)` <br /><br />
-`**CPI** = # Clk Cycles / Instruction ` <br /><br />
+`CPU_TIME = (Instructions/Program) * (Clk Cycles/Instruction) * (Seconds/Clk Cycle)` <br /><br />
+`Relative Performance = (Performance Machine A / Performance Machine B) = (Execution Time B / Execution Time A)` <br /><br />
+`CPI = # Clk Cycles / Instruction ` <br /><br />
+`Clock Rate = # Clk Cycles / Program Time` <br /><br />
+
+** Amadahls Law: Focus on feature improvement with greater Taffected <br />
+`Timproved (s) = (Taffected (s)/improvement factor) + Tunaffected (s)` <br />
 
 ### Logic Design
 #### Parity

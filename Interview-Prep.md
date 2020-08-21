@@ -25,11 +25,11 @@ CPI : Cycles Per Instruction <br />
 ### CPU Architecture
 1. Pipe Lining<br />
    * Pipe Stages<br />
-   ** IF: Fetch: Fetch Instruction from Instruction Memory<br />
-   ** ID: Decode: Decode Instruction Read from Register File<br />
-   ** EX: Execute: Execute Opcode in ALU Block<br />
-   ** MEM: Write to Memory<br />
-   ** WB: Wraite Back from Memory to Register File (For Load Operation)<br />
+   1. IF: Fetch: Fetch Instruction from Instruction Memory<br />
+   2. ID: Decode: Decode Instruction Read from Register File<br />
+   3. EX: Execute: Execute Opcode in ALU Block<br />
+   4. MEM: Write to Memory<br />
+   5. WB: Wraite Back from Memory to Register File (For Load Operation)<br />
  
 2. Cache
 

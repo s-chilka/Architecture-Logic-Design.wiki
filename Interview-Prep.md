@@ -12,7 +12,7 @@ CPI : Cycles Per Instruction <br />
 `CPI = # Clk Cycles / Instruction ` <br /><br />
 `Clock Rate = # Clk Cycles / Program Time` <br /><br />
 
-** Amadahls Law: Focus on feature improvement with greater Taffected <br />
+**Amadahls Law**: Focus on feature improvement with greater Taffected <br />
 `Timproved (s) = (Taffected (s)/improvement factor) + Tunaffected (s)` <br />
 
 ### Logic Design

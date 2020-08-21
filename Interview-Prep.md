@@ -6,6 +6,7 @@
 Instruction Execution Time : Time Taken to execute 1 instruction <br />
 CPU Time : Time taken to Execute a Program <br />
 `
+1. CPU TIME: (Instructions/Program) x (Clk Cycles/Instruction) x (Seconds/Clk Cycle)
 `
 
 ### Logic Design

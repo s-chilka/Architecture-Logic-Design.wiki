@@ -2,9 +2,9 @@
 ### Performance
 * [Ratio's & Proportional Reasoning [PDF]](https://www.nctm.org/Handlers/AttachmentHandler.ashx?attachmentID=Pp2mJ8iXqFA%3D#:~:text=The%20two%20methods%20that%20Bonita,other%20is%20invariant%20as%20the)
 
-* CPU Performance Equations:
+* CPU Performance Equations: <br />
 Instruction Execution Time : Time Taken to execute 1 instruction <br />
-CPU Time : Time taken to Execute a Program
+CPU Time : Time taken to Execute a Program <br />
 `
 `
 

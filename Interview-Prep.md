@@ -23,13 +23,13 @@ CPI : Cycles Per Instruction <br />
 `Timproved (s) = (Taffected (s)/improvement factor) + Tunaffected (s)` <br />
 
 ### CPU Architecture
-1. Pipe Lining
-   * Pipe Stages
-   ** IF: Fetch: Fetch Instruction from Instruction Memory
-   ** ID: Decode: Decode Instruction Read from Register File
-   ** EX: Execute: Execute Opcode in ALU Block
-   ** MEM: Write to Memory
-   ** WB: Wraite Back from Memory to Register File (For Load Operation)
+1. Pipe Lining<br />
+   * Pipe Stages<br />
+   ** IF: Fetch: Fetch Instruction from Instruction Memory<br />
+   ** ID: Decode: Decode Instruction Read from Register File<br />
+   ** EX: Execute: Execute Opcode in ALU Block<br />
+   ** MEM: Write to Memory<br />
+   ** WB: Wraite Back from Memory to Register File (For Load Operation)<br />
  
 2. Cache
 

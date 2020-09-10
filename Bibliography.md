@@ -56,6 +56,7 @@ All reference material listed here:
 * [Current Sensor [TI}](https://www.ti.com/lit/wp/slyy154a/slyy154a.pdf?ts=1597173796034&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
 ### Logic Design
+* [Logic Design & Computer Architecture [BOOK]](https://cseweb.ucsd.edu/classes/wi20/cse140-b/Digital_Design_and_Computer_Architecture_2nd_edition.pdf)
 * [FIFO Design [TI] [PDF]](https://www.ti.com/lit/an/scaa042a/scaa042a.pdf)
 * [Static Timing Analysis [EDU] [PDF]](http://www.ee.bgu.ac.il/~digivlsi/slides/STA_9_1.pdf)
 

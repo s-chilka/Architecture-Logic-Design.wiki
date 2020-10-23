@@ -6,3 +6,9 @@
 *  V = Supply Voltage. Drops with process technologies
 *  a = Activation Factor. How often on average do wires switch
 *  f = Frequency. Increases over generations
+
+
+## References
+*[Isolation & Level Shifters](https://semiengineering.com/knowledge_centers/low-power/techniques/level-shifters-2/)
+*[Near Threshold Computing](https://www.youtube.com/watch?v=Ersdl81yTnM&feature=emb_rel_end)
+*[Near Threshold Power](https://youtu.be/BhiNFe4NYQU)

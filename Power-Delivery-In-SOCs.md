@@ -9,6 +9,7 @@
 
 
 ## References
+* [Packaging Technology](https://c44f5d406df450f4a66b-1b94a87d576253d9446df0a9ca62e142.ssl.cf2.rackcdn.com/2018/12/Amkor_2.5D_Package_and_HDFO_Technical_Article_EN.pdf)
 * [Isolation & Level Shifters](https://semiengineering.com/knowledge_centers/low-power/techniques/level-shifters-2/)
 * [Circuit Basics [VIDEO]](https://www.youtube.com/watch?v=OGa_b26eK2c)
 * [Near Threshold Computing [VIDEO]](https://www.youtube.com/watch?v=Ersdl81yTnM&feature=emb_rel_end)

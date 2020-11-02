@@ -13,5 +13,6 @@
 * [Isolation & Level Shifters](https://semiengineering.com/knowledge_centers/low-power/techniques/level-shifters-2/)
 * [Circuit: Basics [VIDEO]](https://www.youtube.com/watch?v=OGa_b26eK2c)
 * [Circuit: Capacitance [VIDEO]](https://www.youtube.com/watch?v=uVvh18owfZk)
+* [Circuit: Instantaneous Power [VIDEO]](https://www.youtube.com/watch?v=If25y4Nhvw4)
 * [Near Threshold Computing [VIDEO]](https://www.youtube.com/watch?v=Ersdl81yTnM&feature=emb_rel_end)
 * [Near Threshold Power [VIDEO]](https://youtu.be/BhiNFe4NYQU)

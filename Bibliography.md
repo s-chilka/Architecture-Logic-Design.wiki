@@ -60,6 +60,7 @@ All reference material listed here:
 * [FIFO Design [TI] [PDF]](https://www.ti.com/lit/an/scaa042a/scaa042a.pdf)
 * [Static Timing Analysis [EDU] [PDF]](http://www.ee.bgu.ac.il/~digivlsi/slides/STA_9_1.pdf)
 * [Static Timing Analysis [EDU] [PDF]](http://www.eng.biu.ac.il/temanad/files/2017/02/Lecture-3-STA.pdf)
+* [Static Timing Analysis [EDU] [PDF]](http://courses.eees.dei.unibo.it/mphseng-old/wp-content/uploads/2017/04/05_STA_2017_LOI.pdf)
 
 ### Misc Topics:
 * [Hardware Software Partitioning [PDF]](http://courses.ece.ubc.ca/579/hardware_software.pdf)
